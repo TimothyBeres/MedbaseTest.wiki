@@ -1,0 +1,1 @@
+Here is info about our database structure and operations concerning the database.
